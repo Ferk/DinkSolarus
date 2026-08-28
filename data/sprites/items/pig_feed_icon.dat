@@ -1,0 +1,344 @@
+animation {
+  name = "frame_1",
+  src_image = "items/pig_feed_icon.png",
+  directions = {
+    {
+      x = 0,
+      y = 0,
+      frame_width = 63,
+      frame_height = 57,
+      origin_x = 42,
+      origin_y = 41,
+    },
+  },
+}
+
+animation {
+  name = "frame_2",
+  src_image = "items/pig_feed_icon.png",
+  directions = {
+    {
+      x = 63,
+      y = 0,
+      frame_width = 63,
+      frame_height = 57,
+      origin_x = 42,
+      origin_y = 41,
+    },
+  },
+}
+
+animation {
+  name = "frame_3",
+  src_image = "items/pig_feed_icon.png",
+  directions = {
+    {
+      x = 126,
+      y = 0,
+      frame_width = 63,
+      frame_height = 57,
+      origin_x = 42,
+      origin_y = 42,
+    },
+  },
+}
+
+animation {
+  name = "frame_4",
+  src_image = "items/pig_feed_icon.png",
+  directions = {
+    {
+      x = 189,
+      y = 0,
+      frame_width = 63,
+      frame_height = 57,
+      origin_x = 42,
+      origin_y = 41,
+    },
+  },
+}
+
+animation {
+  name = "frame_5",
+  src_image = "items/pig_feed_icon.png",
+  directions = {
+    {
+      x = 252,
+      y = 0,
+      frame_width = 63,
+      frame_height = 57,
+      origin_x = 42,
+      origin_y = 41,
+    },
+  },
+}
+
+animation {
+  name = "frame_6",
+  src_image = "items/pig_feed_icon.png",
+  directions = {
+    {
+      x = 315,
+      y = 0,
+      frame_width = 63,
+      frame_height = 57,
+      origin_x = 42,
+      origin_y = 41,
+    },
+  },
+}
+
+animation {
+  name = "frame_7",
+  src_image = "items/pig_feed_icon.png",
+  directions = {
+    {
+      x = 378,
+      y = 0,
+      frame_width = 63,
+      frame_height = 57,
+      origin_x = 42,
+      origin_y = 41,
+    },
+  },
+}
+
+animation {
+  name = "frame_8",
+  src_image = "items/pig_feed_icon.png",
+  directions = {
+    {
+      x = 441,
+      y = 0,
+      frame_width = 63,
+      frame_height = 57,
+      origin_x = 42,
+      origin_y = 41,
+    },
+  },
+}
+
+animation {
+  name = "frame_9",
+  src_image = "items/pig_feed_icon.png",
+  directions = {
+    {
+      x = 504,
+      y = 0,
+      frame_width = 63,
+      frame_height = 57,
+      origin_x = 42,
+      origin_y = 41,
+    },
+  },
+}
+
+animation {
+  name = "frame_10",
+  src_image = "items/pig_feed_icon.png",
+  directions = {
+    {
+      x = 567,
+      y = 0,
+      frame_width = 63,
+      frame_height = 57,
+      origin_x = 42,
+      origin_y = 41,
+    },
+  },
+}
+
+animation {
+  name = "frame_11",
+  src_image = "items/pig_feed_icon.png",
+  directions = {
+    {
+      x = 630,
+      y = 0,
+      frame_width = 63,
+      frame_height = 57,
+      origin_x = 42,
+      origin_y = 41,
+    },
+  },
+}
+
+animation {
+  name = "frame_12",
+  src_image = "items/pig_feed_icon.png",
+  directions = {
+    {
+      x = 693,
+      y = 0,
+      frame_width = 63,
+      frame_height = 57,
+      origin_x = 42,
+      origin_y = 41,
+    },
+  },
+}
+
+animation {
+  name = "frame_13",
+  src_image = "items/pig_feed_icon.png",
+  directions = {
+    {
+      x = 756,
+      y = 0,
+      frame_width = 63,
+      frame_height = 57,
+      origin_x = 42,
+      origin_y = 41,
+    },
+  },
+}
+
+animation {
+  name = "frame_14",
+  src_image = "items/pig_feed_icon.png",
+  directions = {
+    {
+      x = 819,
+      y = 0,
+      frame_width = 63,
+      frame_height = 57,
+      origin_x = 42,
+      origin_y = 41,
+    },
+  },
+}
+
+animation {
+  name = "frame_15",
+  src_image = "items/pig_feed_icon.png",
+  directions = {
+    {
+      x = 882,
+      y = 0,
+      frame_width = 63,
+      frame_height = 57,
+      origin_x = 42,
+      origin_y = 41,
+    },
+  },
+}
+
+animation {
+  name = "frame_16",
+  src_image = "items/pig_feed_icon.png",
+  directions = {
+    {
+      x = 945,
+      y = 0,
+      frame_width = 63,
+      frame_height = 57,
+      origin_x = 42,
+      origin_y = 41,
+    },
+  },
+}
+
+animation {
+  name = "frame_17",
+  src_image = "items/pig_feed_icon.png",
+  directions = {
+    {
+      x = 1008,
+      y = 0,
+      frame_width = 63,
+      frame_height = 57,
+      origin_x = 42,
+      origin_y = 41,
+    },
+  },
+}
+
+animation {
+  name = "frame_18",
+  src_image = "items/pig_feed_icon.png",
+  directions = {
+    {
+      x = 1071,
+      y = 0,
+      frame_width = 63,
+      frame_height = 57,
+      origin_x = 42,
+      origin_y = 41,
+    },
+  },
+}
+
+animation {
+  name = "frame_19",
+  src_image = "items/pig_feed_icon.png",
+  directions = {
+    {
+      x = 1134,
+      y = 0,
+      frame_width = 63,
+      frame_height = 57,
+      origin_x = 42,
+      origin_y = 41,
+    },
+  },
+}
+
+animation {
+  name = "frame_20",
+  src_image = "items/pig_feed_icon.png",
+  directions = {
+    {
+      x = 1197,
+      y = 0,
+      frame_width = 63,
+      frame_height = 57,
+      origin_x = 42,
+      origin_y = 41,
+    },
+  },
+}
+
+animation {
+  name = "frame_21",
+  src_image = "items/pig_feed_icon.png",
+  directions = {
+    {
+      x = 1260,
+      y = 0,
+      frame_width = 63,
+      frame_height = 57,
+      origin_x = 42,
+      origin_y = 41,
+    },
+  },
+}
+
+animation {
+  name = "frame_22",
+  src_image = "items/pig_feed_icon.png",
+  directions = {
+    {
+      x = 1323,
+      y = 0,
+      frame_width = 63,
+      frame_height = 57,
+      origin_x = 42,
+      origin_y = 41,
+    },
+  },
+}
+
+animation {
+  name = "frame_23",
+  src_image = "items/pig_feed_icon.png",
+  directions = {
+    {
+      x = 1386,
+      y = 0,
+      frame_width = 63,
+      frame_height = 57,
+      origin_x = 13,
+      origin_y = 15,
+    },
+  },
+}

@@ -1,0 +1,15 @@
+quest{
+  solarus_version = "2.1",
+  write_dir = "dinkarus",
+  title = "Dinkarus",
+  short_description = "A Solarus-native remake of Dink Smallwood.",
+  long_description = [[
+A clean-room Solarus port structure for remaking Dink Smallwood using FreeDink data as reference material only.]],
+  author = "Dinkarus contributors",
+  quest_version = "0.1.0",
+  release_date = "2026-08-25",
+  normal_quest_size = "640x480",
+  min_quest_size = "640x480",
+  max_quest_size = "640x480",
+}
+

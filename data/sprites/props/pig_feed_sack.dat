@@ -1,0 +1,179 @@
+animation {
+  name = "frame_1",
+  src_image = "props/pig_feed_sack.png",
+  directions = {
+    {
+      x = 0,
+      y = 0,
+      frame_width = 55,
+      frame_height = 48,
+      origin_x = 28,
+      origin_y = 41,
+    },
+  },
+}
+
+animation {
+  name = "frame_2",
+  src_image = "props/pig_feed_sack.png",
+  directions = {
+    {
+      x = 55,
+      y = 0,
+      frame_width = 55,
+      frame_height = 48,
+      origin_x = 28,
+      origin_y = 41,
+    },
+  },
+}
+
+animation {
+  name = "frame_3",
+  src_image = "props/pig_feed_sack.png",
+  directions = {
+    {
+      x = 110,
+      y = 0,
+      frame_width = 55,
+      frame_height = 48,
+      origin_x = 28,
+      origin_y = 41,
+    },
+  },
+}
+
+animation {
+  name = "frame_4",
+  src_image = "props/pig_feed_sack.png",
+  directions = {
+    {
+      x = 165,
+      y = 0,
+      frame_width = 55,
+      frame_height = 48,
+      origin_x = 28,
+      origin_y = 41,
+    },
+  },
+}
+
+animation {
+  name = "frame_5",
+  src_image = "props/pig_feed_sack.png",
+  directions = {
+    {
+      x = 220,
+      y = 0,
+      frame_width = 55,
+      frame_height = 48,
+      origin_x = 28,
+      origin_y = 41,
+    },
+  },
+}
+
+animation {
+  name = "frame_6",
+  src_image = "props/pig_feed_sack.png",
+  directions = {
+    {
+      x = 275,
+      y = 0,
+      frame_width = 55,
+      frame_height = 48,
+      origin_x = 28,
+      origin_y = 41,
+    },
+  },
+}
+
+animation {
+  name = "frame_7",
+  src_image = "props/pig_feed_sack.png",
+  directions = {
+    {
+      x = 330,
+      y = 0,
+      frame_width = 55,
+      frame_height = 48,
+      origin_x = 28,
+      origin_y = 41,
+    },
+  },
+}
+
+animation {
+  name = "frame_8",
+  src_image = "props/pig_feed_sack.png",
+  directions = {
+    {
+      x = 385,
+      y = 0,
+      frame_width = 55,
+      frame_height = 48,
+      origin_x = 28,
+      origin_y = 41,
+    },
+  },
+}
+
+animation {
+  name = "frame_9",
+  src_image = "props/pig_feed_sack.png",
+  directions = {
+    {
+      x = 440,
+      y = 0,
+      frame_width = 55,
+      frame_height = 48,
+      origin_x = 28,
+      origin_y = 41,
+    },
+  },
+}
+
+animation {
+  name = "frame_10",
+  src_image = "props/pig_feed_sack.png",
+  directions = {
+    {
+      x = 495,
+      y = 0,
+      frame_width = 55,
+      frame_height = 48,
+      origin_x = 28,
+      origin_y = 41,
+    },
+  },
+}
+
+animation {
+  name = "frame_11",
+  src_image = "props/pig_feed_sack.png",
+  directions = {
+    {
+      x = 550,
+      y = 0,
+      frame_width = 55,
+      frame_height = 48,
+      origin_x = 28,
+      origin_y = 41,
+    },
+  },
+}
+
+animation {
+  name = "frame_12",
+  src_image = "props/pig_feed_sack.png",
+  directions = {
+    {
+      x = 605,
+      y = 0,
+      frame_width = 55,
+      frame_height = 48,
+      origin_x = 28,
+      origin_y = 41,
+    },
+  },
+}

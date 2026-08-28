@@ -1,0 +1,14 @@
+animation {
+  name = "frame_1",
+  src_image = "dink_seq/seq355.png",
+  directions = {
+    {
+      x = 0,
+      y = 0,
+      frame_width = 68,
+      frame_height = 50,
+      origin_x = 54,
+      origin_y = 9,
+    },
+  },
+}

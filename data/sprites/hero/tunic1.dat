@@ -1,0 +1,89 @@
+animation {
+  name = "stopped",
+  src_image = "hero/tunic1_stopped.png",
+  frame_delay = 250,
+  frame_to_loop_on = 0,
+  directions = {
+    {
+      x = 0,
+      y = 0,
+      frame_width = 46,
+      frame_height = 98,
+      origin_x = 36,
+      origin_y = 70,
+      num_frames = 6,
+    },
+    {
+      x = 0,
+      y = 98,
+      frame_width = 48,
+      frame_height = 96,
+      origin_x = 32,
+      origin_y = 68,
+      num_frames = 6,
+    },
+    {
+      x = 0,
+      y = 194,
+      frame_width = 44,
+      frame_height = 98,
+      origin_x = 30,
+      origin_y = 71,
+      num_frames = 6,
+    },
+    {
+      x = 0,
+      y = 292,
+      frame_width = 48,
+      frame_height = 98,
+      origin_x = 33,
+      origin_y = 70,
+      num_frames = 6,
+    },
+  }
+}
+
+animation {
+  name = "walking",
+  src_image = "hero/tunic1_walking.png",
+  frame_delay = 75,
+  frame_to_loop_on = 0,
+  directions = {
+    {
+      x = 0,
+      y = 0,
+      frame_width = 62,
+      frame_height = 98,
+      origin_x = 38,
+      origin_y = 72,
+      num_frames = 8,
+    },
+    {
+      x = 0,
+      y = 98,
+      frame_width = 55,
+      frame_height = 98,
+      origin_x = 37,
+      origin_y = 69,
+      num_frames = 8,
+    },
+    {
+      x = 0,
+      y = 196,
+      frame_width = 62,
+      frame_height = 99,
+      origin_x = 38,
+      origin_y = 72,
+      num_frames = 8,
+    },
+    {
+      x = 0,
+      y = 295,
+      frame_width = 58,
+      frame_height = 98,
+      origin_x = 37,
+      origin_y = 69,
+      num_frames = 8,
+    },
+  }
+}

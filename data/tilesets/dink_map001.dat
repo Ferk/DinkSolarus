@@ -1,0 +1,11 @@
+background_color{ 0, 0, 0 }
+
+tile_pattern{
+  id = "background",
+  ground = "traversable",
+  default_layer = 0,
+  x = 0,
+  y = 0,
+  width = 640,
+  height = 480,
+}

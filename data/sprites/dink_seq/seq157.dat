@@ -1,0 +1,44 @@
+animation {
+  name = "frame_1",
+  src_image = "dink_seq/seq157.png",
+  directions = {
+    {
+      x = 0,
+      y = 0,
+      frame_width = 42,
+      frame_height = 40,
+      origin_x = 28,
+      origin_y = 29,
+    },
+  },
+}
+
+animation {
+  name = "frame_2",
+  src_image = "dink_seq/seq157.png",
+  directions = {
+    {
+      x = 42,
+      y = 0,
+      frame_width = 42,
+      frame_height = 40,
+      origin_x = 28,
+      origin_y = 29,
+    },
+  },
+}
+
+animation {
+  name = "frame_3",
+  src_image = "dink_seq/seq157.png",
+  directions = {
+    {
+      x = 84,
+      y = 0,
+      frame_width = 42,
+      frame_height = 40,
+      origin_x = 28,
+      origin_y = 29,
+    },
+  },
+}

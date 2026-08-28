@@ -1,0 +1,41 @@
+map{      id = "dink/001",       description = "Dink screen 001 house" }
+
+tileset{  id = "dink_placeholder", description = "Dink placeholder tileset" }
+tileset{  id = "dink_ts01",     description = "Dink Ts01 converted tileset" }
+tileset{  id = "dink_map001",   description = "Generated Dink screen 001 background" }
+
+sprite{   id = "hero/tunic1",   description = "Dink base tunic" }
+sprite{   id = "hero/dink8",    description = "Dink visual 8-direction sprite" }
+sprite{   id = "hero/fireball8", description = "Dink fireball projectile test sprite" }
+sprite{   id = "hero/transparent_tunic", description = "Transparent built-in hero tunic" }
+sprite{   id = "npcs/mother", description = "Dink mother NPC" }
+sprite{   id = "items/pig_feed_icon", description = "Pig feed inventory icon" }
+sprite{   id = "props/rock",   description = "Dink rock prop" }
+sprite{   id = "props/pig_feed_sack", description = "Pig feed sack pickup" }
+sprite{   id = "dink_seq/seq031", description = "Dink sequence 31 interior walls" }
+sprite{   id = "dink_seq/seq064", description = "Dink sequence 64 interior details" }
+sprite{   id = "dink_seq/seq070", description = "Dink sequence 70 explosion" }
+sprite{   id = "dink_seq/seq086", description = "Dink sequence 86 interior fire" }
+sprite{   id = "dink_seq/seq087", description = "Dink sequence 87 table" }
+sprite{   id = "dink_seq/seq155", description = "Dink sequence 155 fire damage" }
+sprite{   id = "dink_seq/seq156", description = "Dink sequence 156 fire damage" }
+sprite{   id = "dink_seq/seq157", description = "Dink sequence 157 fire damage" }
+sprite{   id = "dink_seq/seq158", description = "Dink sequence 158 hole damage" }
+sprite{   id = "dink_seq/seq161", description = "Dink sequence 161 atomic effect" }
+sprite{   id = "dink_seq/seq165", description = "Dink sequence 165 shiny effect" }
+sprite{   id = "dink_seq/seq355", description = "Dink sequence 355 mother death" }
+sprite{   id = "dink_seq/seq421", description = "Dink sequence 421 food" }
+sprite{   id = "dink_seq/seq422", description = "Dink sequence 422 paper item" }
+sprite{   id = "dink_seq/seq427", description = "Dink sequence 427 fire" }
+sprite{   id = "entities/shadow", description = "Hero shadow placeholder" }
+sprite{   id = "hero/trail",    description = "Hero trail placeholder" }
+sprite{   id = "hero/ground2",  description = "Hero ground effect placeholder" }
+sprite{   id = "hero/sword_stars1", description = "Sword stars placeholder" }
+
+font{     id = "NotoSans-Regular", description = "Noto Sans Regular" }
+
+language{ id = "en",             description = "English" }
+
+file{ path = "scripts/dink",     author = "Dinkarus contributors" }
+file{ path = "maps/dink",        author = "Dinkarus contributors" }
+file{ path = "sprites/hero",     author = "Dinkarus contributors" }

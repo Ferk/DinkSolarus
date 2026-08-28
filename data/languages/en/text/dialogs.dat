@@ -1,0 +1,34 @@
+dialog {
+  id = "treasure_heart_container_1",
+  text = [[Maximum life increased!]]
+}
+
+dialog {
+  id = "s1_roc_opening",
+  text = [[Hey, looks like there's an opening behind this rock.]]
+}
+
+dialog {
+  id = "s1_roc_too_heavy",
+  text = [[It's too heavy for me.  If I was a little stronger...]]
+}
+
+dialog {
+  id = "s1_roc_moving",
+  text = [[It's .. it's moving...]]
+}
+
+dialog {
+  id = "s1_roc_heavy",
+  text = [[..heavy..heavy..]]
+}
+
+dialog {
+  id = "s1_roc_wrong_angle",
+  text = [[It won't budge from this angle.]]
+}
+
+dialog {
+  id = "prototype_strength_boost",
+  text = [[Prototype: strength set to 4.]]
+}

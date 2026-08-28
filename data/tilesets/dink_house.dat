@@ -1,0 +1,21 @@
+background_color{ 0, 0, 0 }
+
+tile_pattern{
+  id = "black",
+  ground = "traversable",
+  default_layer = 0,
+  x = 0,
+  y = 0,
+  width = 48,
+  height = 48,
+}
+
+tile_pattern{
+  id = "wood",
+  ground = "traversable",
+  default_layer = 0,
+  x = 48,
+  y = 0,
+  width = 48,
+  height = 48,
+}

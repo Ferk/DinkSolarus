@@ -1,0 +1,149 @@
+animation {
+  name = "frame_1",
+  src_image = "npcs/mother.png",
+  directions = {
+    {
+      x = 0,
+      y = 0,
+      frame_width = 57,
+      frame_height = 92,
+      origin_x = 38,
+      origin_y = 64,
+    },
+  },
+}
+
+animation {
+  name = "frame_2",
+  src_image = "npcs/mother.png",
+  directions = {
+    {
+      x = 57,
+      y = 0,
+      frame_width = 57,
+      frame_height = 92,
+      origin_x = 37,
+      origin_y = 65,
+    },
+  },
+}
+
+animation {
+  name = "frame_3",
+  src_image = "npcs/mother.png",
+  directions = {
+    {
+      x = 114,
+      y = 0,
+      frame_width = 57,
+      frame_height = 92,
+      origin_x = 36,
+      origin_y = 65,
+    },
+  },
+}
+
+animation {
+  name = "frame_4",
+  src_image = "npcs/mother.png",
+  directions = {
+    {
+      x = 171,
+      y = 0,
+      frame_width = 57,
+      frame_height = 92,
+      origin_x = 34,
+      origin_y = 66,
+    },
+  },
+}
+
+animation {
+  name = "frame_5",
+  src_image = "npcs/mother.png",
+  directions = {
+    {
+      x = 228,
+      y = 0,
+      frame_width = 57,
+      frame_height = 92,
+      origin_x = 33,
+      origin_y = 66,
+    },
+  },
+}
+
+animation {
+  name = "frame_6",
+  src_image = "npcs/mother.png",
+  directions = {
+    {
+      x = 285,
+      y = 0,
+      frame_width = 57,
+      frame_height = 92,
+      origin_x = 33,
+      origin_y = 66,
+    },
+  },
+}
+
+animation {
+  name = "frame_7",
+  src_image = "npcs/mother.png",
+  directions = {
+    {
+      x = 342,
+      y = 0,
+      frame_width = 57,
+      frame_height = 92,
+      origin_x = 34,
+      origin_y = 66,
+    },
+  },
+}
+
+animation {
+  name = "frame_8",
+  src_image = "npcs/mother.png",
+  directions = {
+    {
+      x = 399,
+      y = 0,
+      frame_width = 57,
+      frame_height = 92,
+      origin_x = 34,
+      origin_y = 66,
+    },
+  },
+}
+
+animation {
+  name = "frame_9",
+  src_image = "npcs/mother.png",
+  directions = {
+    {
+      x = 456,
+      y = 0,
+      frame_width = 57,
+      frame_height = 92,
+      origin_x = 33,
+      origin_y = 66,
+    },
+  },
+}
+
+animation {
+  name = "frame_10",
+  src_image = "npcs/mother.png",
+  directions = {
+    {
+      x = 513,
+      y = 0,
+      frame_width = 57,
+      frame_height = 92,
+      origin_x = 36,
+      origin_y = 66,
+    },
+  },
+}

@@ -1,0 +1,89 @@
+animation {
+  name = "frame_1",
+  src_image = "dink_seq/seq165.png",
+  directions = {
+    {
+      x = 0,
+      y = 0,
+      frame_width = 21,
+      frame_height = 21,
+      origin_x = 8,
+      origin_y = 9,
+    },
+  },
+}
+
+animation {
+  name = "frame_2",
+  src_image = "dink_seq/seq165.png",
+  directions = {
+    {
+      x = 21,
+      y = 0,
+      frame_width = 21,
+      frame_height = 21,
+      origin_x = 9,
+      origin_y = 11,
+    },
+  },
+}
+
+animation {
+  name = "frame_3",
+  src_image = "dink_seq/seq165.png",
+  directions = {
+    {
+      x = 42,
+      y = 0,
+      frame_width = 21,
+      frame_height = 21,
+      origin_x = 10,
+      origin_y = 12,
+    },
+  },
+}
+
+animation {
+  name = "frame_4",
+  src_image = "dink_seq/seq165.png",
+  directions = {
+    {
+      x = 63,
+      y = 0,
+      frame_width = 21,
+      frame_height = 21,
+      origin_x = 12,
+      origin_y = 14,
+    },
+  },
+}
+
+animation {
+  name = "frame_5",
+  src_image = "dink_seq/seq165.png",
+  directions = {
+    {
+      x = 84,
+      y = 0,
+      frame_width = 21,
+      frame_height = 21,
+      origin_x = 13,
+      origin_y = 15,
+    },
+  },
+}
+
+animation {
+  name = "frame_6",
+  src_image = "dink_seq/seq165.png",
+  directions = {
+    {
+      x = 105,
+      y = 0,
+      frame_width = 21,
+      frame_height = 21,
+      origin_x = 14,
+      origin_y = 16,
+    },
+  },
+}

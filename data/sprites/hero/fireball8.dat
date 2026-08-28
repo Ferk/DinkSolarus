@@ -1,0 +1,143 @@
+animation {
+  name = "flying_0",
+  src_image = "hero/fireball8_flying.png",
+  frame_delay = 30,
+  frame_to_loop_on = 0,
+  directions = {
+    {
+      x = 0,
+      y = 0,
+      frame_width = 88,
+      frame_height = 31,
+      origin_x = 77,
+      origin_y = 57,
+      num_frames = 5,
+    },
+  }
+}
+
+animation {
+  name = "flying_1",
+  src_image = "hero/fireball8_flying.png",
+  frame_delay = 30,
+  frame_to_loop_on = 0,
+  directions = {
+    {
+      x = 0,
+      y = 31,
+      frame_width = 88,
+      frame_height = 31,
+      origin_x = 77,
+      origin_y = 57,
+      num_frames = 5,
+    },
+  }
+}
+
+animation {
+  name = "flying_2",
+  src_image = "hero/fireball8_flying.png",
+  frame_delay = 30,
+  frame_to_loop_on = 0,
+  directions = {
+    {
+      x = 0,
+      y = 62,
+      frame_width = 31,
+      frame_height = 88,
+      origin_x = 15,
+      origin_y = 48,
+      num_frames = 5,
+    },
+  }
+}
+
+animation {
+  name = "flying_3",
+  src_image = "hero/fireball8_flying.png",
+  frame_delay = 30,
+  frame_to_loop_on = 0,
+  directions = {
+    {
+      x = 0,
+      y = 150,
+      frame_width = 88,
+      frame_height = 31,
+      origin_x = 9,
+      origin_y = 57,
+      num_frames = 5,
+    },
+  }
+}
+
+animation {
+  name = "flying_4",
+  src_image = "hero/fireball8_flying.png",
+  frame_delay = 30,
+  frame_to_loop_on = 0,
+  directions = {
+    {
+      x = 0,
+      y = 181,
+      frame_width = 88,
+      frame_height = 31,
+      origin_x = 9,
+      origin_y = 57,
+      num_frames = 5,
+    },
+  }
+}
+
+animation {
+  name = "flying_5",
+  src_image = "hero/fireball8_flying.png",
+  frame_delay = 30,
+  frame_to_loop_on = 0,
+  directions = {
+    {
+      x = 0,
+      y = 212,
+      frame_width = 88,
+      frame_height = 31,
+      origin_x = 9,
+      origin_y = 57,
+      num_frames = 5,
+    },
+  }
+}
+
+animation {
+  name = "flying_6",
+  src_image = "hero/fireball8_flying.png",
+  frame_delay = 30,
+  frame_to_loop_on = 0,
+  directions = {
+    {
+      x = 0,
+      y = 243,
+      frame_width = 31,
+      frame_height = 88,
+      origin_x = 14,
+      origin_y = 118,
+      num_frames = 5,
+    },
+  }
+}
+
+animation {
+  name = "flying_7",
+  src_image = "hero/fireball8_flying.png",
+  frame_delay = 30,
+  frame_to_loop_on = 0,
+  directions = {
+    {
+      x = 0,
+      y = 331,
+      frame_width = 88,
+      frame_height = 31,
+      origin_x = 77,
+      origin_y = 57,
+      num_frames = 5,
+    },
+  }
+}
